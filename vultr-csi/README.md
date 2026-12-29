@@ -1,4 +1,4 @@
-# Vultr-ccm
+# Vultr-csi
 
 The Container Storage Interface ([CSI](https://github.com/container-storage-interface/spec)) Driver for Vultr [Block Storage](https://www.vultr.com/products/block-storage/). This driver allows you to use Vultr Block Storage with your container orchestrator. We have tested this CSI on Kubernetes.
 
@@ -18,7 +18,7 @@ helm repo add vultr https://vultr.github.io/helm-charts
 helm repo update
 ```
 
-See [helm repo](https://helm.sh/docs/helm/helm_repo/)for command documentation.
+See [helm repo](https://helm.sh/docs/helm/helm_repo/) for command documentation.
 
 ### Installing the Chart
 
@@ -35,10 +35,10 @@ Second, you will deploy the helm chart.
 helm install [RELEASE_NAME] vultr/vultr-csi
 ```
 
-This will deploy all necessary services, deployments, rbac, and various other resources required for cert-manager.
+This will deploy all necessary services, deployments, rbac, and various other resources required for the CSI driver.
 
 ### Uninstall the Chart
-To uninstall the webhook run the following:
+To uninstall the chart run the following:
 
 ```shell
 # Helm
