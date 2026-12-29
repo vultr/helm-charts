@@ -37,10 +37,10 @@ Second, you will deploy the helm chart.
 helm install [RELEASE_NAME] vultr/vultr-ccm
 ```
 
-This will deploy all necessary services, deployments, rbac, and various other resources required for cert-manager.
+This will deploy all necessary services, deployments, rbac, and various other resources required for the CCM.
 
 ### Uninstall the Chart
-To uninstall the webhook run the following:
+To uninstall the chart run the following:
 
 ```shell
 # Helm
